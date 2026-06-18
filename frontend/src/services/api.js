@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const API_URL = 'https://music-project-2mdt.onrender.com/api';
 
 import axios from 'axios';
 
